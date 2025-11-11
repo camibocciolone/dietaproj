@@ -1354,7 +1354,7 @@ Mediterránea \> Nórdica \> Flexitariana \> Omnívora.
 # Electre
 
 Se aplicó el método ELECTRE I empleando la matriz de decisión
-normalizada (*nadir*) y los pesos globales derivados del modelo AHP para semplfiar la comparacion entre los distintos metodos.\
+normalizada (*nadir*) debido a que las variables presentan escalas diferentes y los pesos globales derivados del modelo AHP para semplfiar la comparacion entre los distintos metodos.\
 El procedimiento ha incluido el cálculo de las matrices de concordancia
 y discordancia, la aplicación de los umbrales de veto y la obtención del
 núcleo aproximado.

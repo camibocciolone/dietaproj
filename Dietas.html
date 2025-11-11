@@ -2089,7 +2089,7 @@ Consumo de alimentos de origen animal.EconomiaEtica
 </section>
 <section id="electre" class="level1" data-number="4">
 <h1 data-number="4"><span class="header-section-number">4</span> Electre</h1>
-<p>Se aplicó el método ELECTRE I empleando la matriz de decisión normalizada (<em>nadir</em>) y los pesos globales derivados del modelo AHP.<br>
+<p>Se aplicó el método ELECTRE I empleando la matriz de decisión normalizada (<em>nadir</em>) debido a que las variables presentan escalas diferentes y los pesos globales derivados del modelo AHP para semplfiar la comparacion entre los distintos metodos.<br>
 El procedimiento ha incluido el cálculo de las matrices de concordancia y discordancia, la aplicación de los umbrales de veto y la obtención del núcleo aproximado.</p>
 <div class="cell">
 <details open="" class="code-fold">
@@ -2270,7 +2270,7 @@ En esta última configuración, al <strong>eliminar el veto sobre la adecuación
 </section>
 <section id="promethee" class="level1" data-number="5">
 <h1 data-number="5"><span class="header-section-number">5</span> Promethee</h1>
-<p>Se aplicó el método <strong>PROMETHEE</strong> empleando la <strong>matriz de decisión normalizada (<em>nadir</em>)</strong>, debido a que las variables presentan <strong>escalas diferentes</strong>, de forma análoga al procedimiento seguido en <strong>ELECTRE</strong>. Para la tabla de funciones de preferencia se utilizó la matriz <code>tab.fpref</code>, que contiene los parámetros de los <strong>criterios</strong> (tipos de función, umbrales de indiferencia y preferencia). Se elegio utilizar funciones de preferencia lineales con parámetros p=0 y q=1, dado que los criterios considerados presentan valores ya normalizados (entre 0 y 1). Por los pesos se utilizaron los mismos de AHP. El análisis se realizó mediante las variantes <strong>PROMETHEE I</strong> y <strong>PROMETHEE II</strong>, que permiten obtener respectivamente los <strong>flujos positivos y negativos</strong> (preferencias parciales) y el <strong>flujo neto global</strong> (ordenamiento completo de las alternativas). Además, se aplicó <strong>PROMETHEE Media</strong> y <strong>PROMETHEE Windows</strong> .</p>
+<p>Se aplicó el método <strong>PROMETHEE</strong> empleando la <strong>matriz de decisión normalizada (<em>nadir</em>)</strong>, debido a que las variables presentan <strong>escalas diferentes</strong>, de forma análoga al procedimiento seguido en <strong>ELECTRE</strong>. Para la tabla de funciones de preferencia se utilizó la matriz <code>tab.fpref</code>, que contiene los parámetros de los <strong>criterios</strong> (tipos de función, umbrales de indiferencia y preferencia). Se elegio utilizar funciones de preferencia lineales con parámetros p=0 y q=1, dado que los criterios considerados presentan valores ya normalizados (entre 0 y 1). Por los pesos se utilizaron los mismos de AHP para semplfiar la comparacion entre los distintos metodos. El análisis se realizó mediante las variantes <strong>PROMETHEE I</strong> y <strong>PROMETHEE II</strong>, que permiten obtener respectivamente los <strong>flujos positivos y negativos</strong> (preferencias parciales) y el <strong>flujo neto global</strong> (ordenamiento completo de las alternativas). Además, se aplicó <strong>PROMETHEE Media</strong> y <strong>PROMETHEE Windows</strong> .</p>
 <section id="promethe-i" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="promethe-i"><span class="header-section-number">5.1</span> PROMETHE I</h2>
 <div class="cell">
