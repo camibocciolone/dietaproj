@@ -1354,7 +1354,7 @@ Mediterránea \> Nórdica \> Flexitariana \> Omnívora.
 # Electre
 
 Se aplicó el método ELECTRE I empleando la matriz de decisión
-normalizada (*nadir*) y los pesos globales derivados del modelo AHP.\
+normalizada (*nadir*) y los pesos globales derivados del modelo AHP para semplfiar la comparacion entre los distintos metodos.\
 El procedimiento ha incluido el cálculo de las matrices de concordancia
 y discordancia, la aplicación de los umbrales de veto y la obtención del
 núcleo aproximado.
@@ -1475,6 +1475,7 @@ entre salud, sostenibilidad y adecuación nutricional.
 
 Se aplicó el método **PROMETHEE** empleando la **matriz de decisión normalizada (*nadir*)**, debido a que las variables presentan **escalas diferentes**, de forma análoga al procedimiento seguido en **ELECTRE**.
 Para la tabla de funciones de preferencia se utilizó la matriz `tab.fpref`, que contiene los parámetros de los **criterios** (tipos de función, umbrales de indiferencia y preferencia). Se elegio utilizar funciones de preferencia lineales con parámetros p=0 y q=1, dado que los criterios considerados presentan valores ya normalizados (entre 0 y 1).
+Por los pesos se utilizaron los mismos de AHP para semplfiar la comparacion entre los distintos metodos.
 El análisis se realizó mediante las variantes **PROMETHEE I** y **PROMETHEE II**, que permiten obtener respectivamente los **flujos positivos y negativos** (preferencias parciales) y el **flujo neto global** (ordenamiento completo de las alternativas).
 Además, se aplicó **PROMETHEE Media** y  **PROMETHEE Windows** .
 
