@@ -1330,10 +1330,48 @@ df_scores
 
 
 ```
-
 ### Analysis resultado
 
 Resulta el mismo ranking producido en AHP con autovalor. Solo cambian los pesos
+
+## AHP usando diagram
+```{r}
+
+labels <- c(
+  "Salud Cardiovascular.Salud",
+  "Riesgo de diabetes tipo 2.Salud",
+  "Emisiones de GEI (CO2 eq.).Ambiente",
+  "Consumo de alimentos de origen animal.EconomiaEtica",
+  "Consumo hídrico (huella de agua).Ambiente",
+  "Adecuación nutricional.Salud",
+  "Uso del suelo (huella territorial).Ambiente",
+  "Costo medio de la dieta.EconomiaEtica"
+)
+
+# matrice coerente AHP
+A <- outer(w_criterios, w_criterios, "/")
+
+
+X <- multicriterio.crea.matrizvaloraciones(t(A), 8, labels)
+matriznivel2_06 = array(NA, dim = c(6,6,8))
+matriznivel2_06[,,1] = tb1
+matriznivel2_06[,,2] = tb2
+matriznivel2_06[,,3] = tb3
+matriznivel2_06[,,4] = tb4
+matriznivel2_06[,,5] = tb5
+matriznivel2_06[,,6] = tb6
+matriznivel2_06[,,7] = tb7
+matriznivel2_06[,,8] = tb8
+dimnames(matriznivel2_06)[[1]] = alts
+dimnames(matriznivel2_06)[[2]] = alts
+matriznivel2_06
+
+multicriterio.metodoahp.diagrama(X,matriznivel2_06)
+```
+
+Mismos resultados variante 3
+
+
 
 
 ## Analysis de l'inconsistencia
